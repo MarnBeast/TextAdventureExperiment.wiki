@@ -1,0 +1,1 @@
+This is a library I am creating that will allow for custom text adventures, similar to the old telnet adventures and parsely games.
